@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+h1{
+    text-align: center;
+    font-size: 150px;
+    color: rgb(17, 1, 168);
+    }
+p{
+    color: rgb(255, 174, 0);
+    font-size: 25px;
+}
+body{
+    background-color: rgb(83, 0, 0);
+}
+.game_info{
+    color: rgb(85, 205, 255);
+    font-size: 25px;
+}
+h2{
+    color: rgb(17, 1, 168);
+    font-size: 50px;
+    text-align: center;
+}
+h3{
+    font-size: 30px;
+}
+.game_info_link{
+    color: blue;
+}
+.text_left{
+    text-align: left;
+}
+.catalog{ 
+    font-family: "Oswald", sans-serif;
+    font-size: 30px;
+    color: rgb(192, 73, 18);
+
+}
+.game_img{
+    width: 400px;
+}
+.text_center{
+    text-align: center;
+    font-size: 70px;
+    color: rgb(17, 1, 168);
+}
